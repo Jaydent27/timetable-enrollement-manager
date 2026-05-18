@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/PrimaryMain.dir/main.cpp.o -o ../PrimaryMain  libTimetableManager.a 

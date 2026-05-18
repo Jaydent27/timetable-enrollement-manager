@@ -1,0 +1,2 @@
+/usr/bin/ar qc libTimetableManager.a CMakeFiles/TimetableManager.dir/timetable_manager.cpp.o
+/usr/bin/ranlib libTimetableManager.a
